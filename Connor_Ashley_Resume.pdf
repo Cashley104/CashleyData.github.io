@@ -38,7 +38,7 @@ endobj
 /URI (mailto\072cashleydata\100gmail\056com)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 229.5148 684.8 334.76 697.64 ]
+/Rect [ 227.3302 681.34 331.1 694 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -51,7 +51,7 @@ endobj
 /URI (https\072\057\057www\056linkedin\056com\057in\057cashleydata\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 342.25 684.8 462.6143 697.64 ]
+/Rect [ 338.485 681.34 457.162 694 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -64,7 +64,7 @@ endobj
 /URI (https\072\057\057cashley104\056github\056io\057CashleyData\056github\056io\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 73.68 672.7 261.5185 685.54 ]
+/Rect [ 73.68 670.0813 258.8853 682.1313 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -77,7 +77,7 @@ endobj
 /URI (https\072\057\057cashley104\056github\056io\057CashleyData\056github\056io\057\043walmart\055store\055performance)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 87.01 261.38 215.9099 274.04 ]
+/Rect [ 90.68 271.59 219.5799 284.25 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -90,7 +90,7 @@ endobj
 /URI (https\072\057\057cashley104\056github\056io\057CashleyData\056github\056io\057\043us\055import\055duty\055exposure)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 87.01 224.58 210.9725 237.24 ]
+/Rect [ 90.68 222.39 214.6425 235.05 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -103,7 +103,7 @@ endobj
 /URI (https\072\057\057cashley104\056github\056io\057CashleyData\056github\056io\057\043gravity\055in\055the\055nba)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 87.01 187.78 175.2185 200.44 ]
+/Rect [ 90.68 197.29 178.8886 209.95 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -116,560 +116,18 @@ endobj
 /URI (https\072\057\057cashley104\056github\056io\057CashleyData\056github\056io\057\043left\055right\055audio\055splitter)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 87.01 150.98 200.4225 163.64 ]
+/Rect [ 90.68 172.19 204.0925 184.85 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/Length 8393
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2936
 >>
 stream
-1 0 0 1 0 0 cm
-BT
-/F1 12 Tf
-14.4 TL
-ET
-q
-1 0 0 1 73.68 700.64 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 2 Tm
-/F2 20 Tf
-22 TL
-(Connor Ashley) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 673.44 cm
-q
-BT
-1 0 0 1 0 13.5 Tm
-12.1 TL
-/F3 10.7 Tf
-0 0 0 rg
-(New Canaan\054 CT \174 \050203\051 505\0554137 \174 ) Tj
-(cashleydata\100gmail\056com) Tj
-( \174 ) Tj
-(linkedin\056com\057in\057cashleydata) Tj
-( \174) Tj
-T*
-(cashley104\056github\056io\057CashleyData\056github\056io) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 650.04 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1 Tm
-/F2 13.4 Tf
-14.4 TL
-(Profile) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 648.49 cm
-q
-0.55 w
-1 J
-0 0 0 RG
-n
-0 0 m
-464.64 0 l
-S
-Q
-Q
-q
-1 0 0 1 73.68 610.34 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 25.6 Tm
-/F3 10.55 Tf
-12.05 TL
-(Data analyst with an economics background and experience cleaning\054 transforming\054 and validating nonprofit) Tj
-T*
-(and property data\056 Builds Tableau reporting and independent SQL\054 Python\054 and Power BI projects covering) Tj
-T*
-(data modeling\054 forecasting\054 and reconciliation\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 592.44 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1 Tm
-/F2 13.4 Tf
-14.4 TL
-(Skills) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 590.89 cm
-q
-0.55 w
-1 J
-0 0 0 RG
-n
-0 0 m
-464.64 0 l
-S
-Q
-Q
-q
-1 0 0 1 73.68 553.24 cm
-q
-BT
-1 0 0 1 17 25.6 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20> Tj
-/F2 10.55 Tf
-(Tools \046 Technologies\072) Tj
-/F3 10.55 Tf
-( SQL Server \050joins\054 CTEs\054 window functions\051\054 Excel \050PivotTables\054 SUMIFS\054) Tj
-T*
-10 0 Td
-(INDEX\057MATCH\051\054 Power BI \050DAX\051\054 Tableau\054 Python \050Pandas\054 Selenium\054 BeautifulSoup\051\054 AI tools) Tj
-T*
-(\050ChatGPT\054 Claude\051) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 528.49 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20> Tj
-/F2 10.55 Tf
-(Analytical Skills\072) Tj
-/F3 10.55 Tf
-( Data cleaning and transformation\054 data modeling\054 dashboard development\054 forecasting\054) Tj
-T*
-10 0 Td
-(variance analysis\054 reconciliation\054 data validation\054 web scraping\054 stakeholder reporting) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 510.59 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1 Tm
-/F2 13.4 Tf
-14.4 TL
-(Professional Experience) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 509.04 cm
-q
-0.55 w
-1 J
-0 0 0 RG
-n
-0 0 m
-464.64 0 l
-S
-Q
-Q
-q
-1 0 0 1 73.68 495.19 cm
-q
-BT
-1 0 0 1 0 1.5 Tm
-12.05 TL
-/F2 10.55 Tf
-0 0 0 rg
-(Career Resources\054 Inc\056) Tj
-/F3 10.55 Tf
-( \055 Bridgeport\054 CT \174 ) Tj
-/F2 10.55 Tf
-(Data Analyst) Tj
-/F3 10.55 Tf
-( \174 Feb 2025 to Present) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 470.69 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f204275696c74205461626c6561752064617368626f6172647320636f6d706172696e6720666f7572207965617273206f6620436f6e6e65637469637574207265656e747279207472656e6473206163726f737320656e642d6f662d73656e74656e636520616e64> Tj
-T*
-10 0 Td
-(community\055supervision populations\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 445.94 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20436f6d62696e6564206d756c74692d7965617220457863656c206461746120616e642072657368617065642069742066726f6d207769646520746f206c6f6e6720666f726d617420666f72205461626c6561753b2076616c69646174656420616e6e75616c> Tj
-T*
-10 0 Td
-(percentages and separated housing measures by source and population\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 421.19 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f204372656174656420616e6420726566696e65642046593230323420696d7061637420696e666f67726170686963732077697468206c6561646572736869702c2070726573656e74696e67206f7574636f6d657320636f766572696e672034382c393433> Tj
-T*
-10 0 Td
-(individuals\054 nearly 3\054000 case\055managed clients\054 and 300\053 employers for board members and funders\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 407.34 cm
-q
-BT
-1 0 0 1 0 1.5 Tm
-12.05 TL
-/F2 10.55 Tf
-0 0 0 rg
-(New Canaan Land Trust) Tj
-/F3 10.55 Tf
-( \055 New Canaan\054 CT \174 ) Tj
-/F2 10.55 Tf
-(Data Analyst) Tj
-/F3 10.55 Tf
-( \174 Feb 2024 to Dec 2024) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 382.84 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f204275696c7420507974686f6e2f53656c656e69756d20776f726b666c6f777320746f20636f6c6c6563742063757272656e74206d756e69636970616c2070726f70657274792d6f776e6572206461746120616e642070726f6475636520616e20457863656c> Tj
-T*
-10 0 Td
-(list staff used for outreach to neighboring property owners\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 358.09 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f204d6174636865642070726f70657274792d6f776e6572207265636f72647320616761696e7374204c6974746c6520477265656e204c696768742043524d206578706f72747320696e20457863656c2c206964656e74696679696e67206578697374696e67> Tj
-T*
-10 0 Td
-(members and ownership changes for staff outreach\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 333.34 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20496e76657374696761746564206d697373696e6720616e6420696e636f6e73697374656e74206f776e6572207265636f72647320616e6420726566696e65642074686520757064617465206c6f67696320736f207468652066696e616c206f75747265616368206c697374> Tj
-T*
-10 0 Td
-(stayed accurate\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 319.49 cm
-q
-BT
-1 0 0 1 0 1.5 Tm
-12.05 TL
-/F2 10.55 Tf
-0 0 0 rg
-(ClearVest Advisers LLC) Tj
-/F3 10.55 Tf
-( \055 New York\054 NY \174 ) Tj
-/F2 10.55 Tf
-(Data Analyst Intern) Tj
-/F3 10.55 Tf
-( \174 May 2017 to August 2017) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 294.99 cm
-q
-BT
-1 0 0 1 17 13.55 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20436f2d646576656c6f70656420507974686f6e20646174612d6d696e696e6720746f6f6c7320776974682053656c656e69756d2c2042656175746966756c536f757020616e642050616e6461732074686174206175746f6d61746564> Tj
-T*
-10 0 Td
-(securities data collection and restructured results into analysis\055ready datasets\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 277.09 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1 Tm
-/F2 13.4 Tf
-14.4 TL
-(Selected Projects) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 275.54 cm
-q
-0.55 w
-1 J
-0 0 0 RG
-n
-0 0 m
-464.64 0 l
-S
-Q
-Q
-q
-1 0 0 1 73.68 237.89 cm
-q
-BT
-1 0 0 1 17 25.6 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20> Tj
-/F2 10.55 Tf
-(Walmart Store Performance) Tj
-/F3 10.55 Tf
-( \055 Built an independent Python\054 SQL Server and Power BI project for) Tj
-T*
-10 0 Td
-(421\054570 weekly sales records\054 with a star schema\054 SQL reporting views\054 joins\054 aggregations\054 validation) Tj
-T*
-(queries\054 DAX measures and forecasting\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 201.09 cm
-q
-BT
-1 0 0 1 17 25.6 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20> Tj
-/F2 10.55 Tf
-(U\056S\056 Import Duty Exposure) Tj
-/F3 10.55 Tf
-( \055 Built a Power BI dashboard analyzing \0441\05614T in 2025 machinery and) Tj
-T*
-10 0 Td
-(electronics imports and \04480\0560B in calculated duties\054 with measures for dutiable value\054 effective duty rate\054) Tj
-T*
-(and sourcing\055country exposure\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 164.29 cm
-q
-BT
-1 0 0 1 17 25.6 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20> Tj
-/F2 10.55 Tf
-(Gravity in the NBA) Tj
-/F3 10.55 Tf
-( \055 Built a Python pipeline and interactive dashboard using play\055by\055play and rotation) Tj
-T*
-10 0 Td
-(data to reconstruct lineups and analyze teammate shooting with and without each player\054 with lineup and) Tj
-T*
-(data\055quality checks\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 127.49 cm
-q
-BT
-1 0 0 1 17 25.6 Tm
--10 0 Td
-12.05 TL
-/F3 10.55 Tf
-0 0 0 rg
-<7f20> Tj
-/F2 10.55 Tf
-(Left Right Audio Splitter) Tj
-/F3 10.55 Tf
-( \055 Built and published a Chrome extension used by 1\054000\053 users\054 using the Web) Tj
-T*
-10 0 Td
-(Audio API for per\055tab channel routing\054 one\055ear audio correction\054 channel swapping\054 and automatic) Tj
-T*
-(window\055based routing\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 109.59 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1 Tm
-/F2 13.4 Tf
-14.4 TL
-(Education) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 108.04 cm
-q
-0.55 w
-1 J
-0 0 0 RG
-n
-0 0 m
-464.64 0 l
-S
-Q
-Q
-q
-1 0 0 1 73.68 94.49 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1.5 Tm
-/F2 10.55 Tf
-12.05 TL
-(Union College \055 Schenectady\054 NY \174 B\056A\056 in Economics) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 81.34 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1.5 Tm
-/F3 10.55 Tf
-12.05 TL
-(Relevant coursework\072 Econometrics\054 Finance\054 Accounting\054 Quantitative Methods in Economics) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 68.19 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1.5 Tm
-/F3 10.55 Tf
-12.05 TL
-(Google Data Analytics Professional Certificate) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 73.68 55.04 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 1.5 Tm
-/F3 10.55 Tf
-12.05 TL
-(Codecademy \055 Analyze Data with SQL Skill Path) Tj
-T*
-ET
-Q
-Q
-
+Gatm=gN)%.&q/)-i)/0iBO4)4Ama+i/sRk5ji!UYR4>te,U=N[#mLC3.$]kNdi_(NZ#%P5QE+ha!ZF>ul-lQhJGJsHh!ZM$lse,_h?>G9flY5c^=R#H9D3Q*lJ&A4)**Yg_2&Q?0ui7]mp>>U/'JE*@hG3m0GLh>-UV<1Ai^T*'M>]QZcL)M24K&+dsmMMchMdi^aS^'C[@Du]U4W_U$'I,p$>u&!oJoG>%kSgf(gSWCr-S*M_:JmfhZe?$2s)M22hFCf+4T!?F_Y(VBjr6/EN2tB:a14H&9[n)=qfJ-AssJb(9hial7-[b(I6[c9)qjj/:\dS:0SAXWuEo&,a.#QZc6^H;^;.lBcFnS^#nVqrj*Skc&u`lgP)j+U"9jCSZ'T[$o*14BR+l]>QIS1`!j=IoWkVNP#kH=WEF6-u9q\G.hg(3;)3$i.\EpGhb_Nht-e[4;tQjP'+hn$kUN]`j-n<K*N_9<N'.LL>DF]DQZu>Uj/Len\#W?MBWYV<k=C3S/&%Pl+GRV^dj?f.n64FZET4#;(?E;FR9Ur/NcB5A:g^GRtWE*Ckah:fi_1;eUf.VAd-M?a"Aj0V1q_?/S7tdD&0U<la.]b0sMGf<EOGCq6J2H<d(/DqJNuWk=R=[AeuP&K3q&V9mp'Ob?UkF!1m[28dbWT2X;pOo1WVLKJ@_iC6]\*!,UZ":O[a)DQ`G=QC6pO-6A02gD2`mEt'*ZA%N!`$lUVMg<mucQA.c\=6CnI%_$Vc3Sq7e2Sc3a1/d16g#8`G+"'bt]_K*C@V9m*MB0;EqAt4!l$QL:0Z7.5nU$*(X!L%WTjX7WfA/;$&FFURD`Vg^s/*!VISW@da")G=X;bf`)^NeRab":9_^:QR5Y%"VcsRV5cgfi!a@%2P]ZVq3Ng6q#]2hpWoD4dR4jVAmkQOI:)?GgnEqHn8C:W6R0's<3YZPDkC0h`&5jn-u7G;AA'@2-POuE8@.dfa&arHhYEU[!AFmH#r1a99IUdSh#GrCuGM1s*6q[]+SYoF.+hUA=qBl4^+e-C?Tdb1si%a4UUPHKAkcdo?s4#j*hmg\90CB;b/&Oob]!KPig,4Y@q[)Xf+9]s]T9snnoD&KM@^.*k5BB:MZ8f5IuPnjR44U(0MESs:U0jsG\@W-KX8aB&H0!%;ea@i+,<.p[.CL/WlKMeEThaN,2^)%:E20`?4!JFJ+HtJb#1.#PG)4m7e+p)bJ=+s<fFINW#M7GIa'\/GNVMtHm2Y3GSq#e6,HB(,bYtcZG2cp[s2$I5TMtTZsEBe3i!Sb_CR9!G)b6l(.[UN+cpRt?m&\T1GH4I8Q#3acefuWo;@j3Q^[DM4D(9-JN/U!$GLoBupDtISi>-</sCfK$R^9S7KPh`f]#2HO"Hsi>10bVg2h@dXmr,?tq!caq-f3p:c.Pp$qB4@?$3i/,HlqWY>FK_7d%!N:n9lM7]J-Jsr8K;`=,K$d1*;mWJ:\36_7tMfu]EBSP.^QENrbAI+,@L(:>;$pR(8U.$?jpoQZP41BWnihKE;`I>5UpD&TkfG*U35Tb<JFtH$Z7FgZP'C!@1>`W^/\`E(Qa94WUC(jM(baI9p<IIC#u=sp2aH!4m7Z-b)lR#E"PC3q*tH1)TLY6+i.o-F1)i@CoR'_/5o3Z+O;@uAiX(HB]L0/kH_7UnS23g-mo"gDB%Y*/Vhpb]u@o*KpKlE8K]OYGjscuKk/mFL$/8Kd.`.Pr"e>=.=V08D6e-F"M0pG--=jc,[am?1$;B3Q<d*u5pGcSNpn`0=>p!GOZFeuK@6Vg`,/S6n'^RL;_IWFppo/S)\!BP(;*a^Ub'U_QpWINH34ipW2J=M%E>)0MkWq6I?>?IJa!+@*;Vc$58#Y&0.2gYg-<AUQ[S_nE2#YK=J:ZOq=]rSHKWfuGo$lb_G;"o7l<:=liecuh*goSD%$t5SV<o[LXjWE88mI=?2#Fo(OVu#`s'Ud;JBYQi6Yf0e:JshKPQG"9Mi"E<J&M$ctARE;n(\tBa&g58QtlN7bE@3*0(5YAD-"VXIu-3l'mG)3=;5k%_!-qoDF3K2B3bUo.V)iIJ`FahN2VZNl[6qGQtusfep.0?ro\,Anp.+4E<eZZJBLWDd_#LDM&rLf'R=T='6tFC;kk$J:8>Wj.Y@>@O]59oHM4(d*cl%QP_!K;V14HBn/4ZD`R9(=hU/2M37"q[gG4=JV?Y_C:_N`EUZu>>qW8%N"iO9W:HV.8@]o3"u]$?p'SObh9a_%8_2b#;Y;?Z\lW^TZb'kU$NOLrK%$iaG.CfWf,_Q+rJQAIK`uZSj8dn).%=4T8X57=-aZqNUm_sOrSo_>#^cHPC6.c6s7EHWp*$>QYW!:H%D#J,@5o#eCS5M?o8S](TSZWc8GlJ^M`r=X8=ks`X,'h\#J42(W4p2m9.B6qA)+6,Eu#?=X,2uF)/f%+C(OhV:%#(o!GGJ0%jp,;:+Q@\G^Nb'&rbhY06p\KhJ7R9SH+O+U%-UNq6P*dPG!'g#!@1kcSdWJ@[*n(@r+W0X7AQg8ZCc'60g;1:s,V/F&/::&#fKO?'^co8+Y>LqGLtQ%ALf-I=otG,LtIp=s/QJ001Qo"9/tHEGQaM`QYV@:/md:^(e0`gJGI'(D#duWnU2cdW1jP()hT[e/*3@Fa#7R`#gKF:ilRS4d$#%e3iuDdle&oZhtRBRJ*<4EHc7b'!6\k"39]/12Qa!j$-23%Mm_?)BTM0Nu-KYBiSM04K#[nW2YEOin?N`^V1&jItO(<`]jiOb(O<JHk298W31\BlKKHc*nQ8chRVgFo_KXCLR]7cmHs.2repCPjE4676!u]i">rlf2iA'*?36A(P6D]q/iuiK'fna1XtWFNmZROD5]Waa3VskY%eP*DmeXUpF0m,1@;UjJGA]Mjk[Dim]7TtpJOr^f;j"6p#WLd61Ym&,;^1iu$#!5KpgrdXec,WnFn]k~>
 endstream
 endobj
 12 0 obj
@@ -704,47 +162,72 @@ endobj
 /Name /F3
 /Subtype /Type1
 /Type /Font
+/ToUnicode 17 0 R
 >>
 endobj
 16 0 obj
 <<
 /Author (Connor Ashley)
-/CreationDate (D\07220261020175714\05504\04700\047)
-/Creator (\050unspecified\051)
+/CreationDate (D\07220261113113646\05505\04700\047)
+/Creator (anonymous)
 /Keywords ()
-/ModDate (D\07220261020175714\05504\04700\047)
+/ModDate (D\07220261113113646\05505\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Connor Ashley Resume)
+/Subject (unspecified)
+/Title (Connor Ashley \055 Data BI Analyst)
 /Trapped /False
 >>
 endobj
+17 0 obj
+<<
+/Length 331
+>>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /TimesBulletUnicode def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+1 beginbfchar
+<7F> <2022>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
 xref
-0 17
+0 18
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
 0000000142 00000 n 
 0000000388 00000 n 
-0000000570 00000 n 
-0000000779 00000 n 
+0000000567 00000 n 
+0000000774 00000 n 
 0000001001 00000 n 
 0000001259 00000 n 
 0000001518 00000 n 
 0000001772 00000 n 
 0000002034 00000 n 
-0000010480 00000 n 
-0000010535 00000 n 
-0000010643 00000 n 
-0000010752 00000 n 
-0000010862 00000 n 
+0000005063 00000 n 
+0000005118 00000 n 
+0000005226 00000 n 
+0000005335 00000 n 
+0000005463 00000 n 
+0000005783 00000 n 
 trailer
 <<
-/Size 17
+/Size 18
 /Root 1 0 R
 /Info 16 0 R
-/ID [ ( KC\0316\304\034\317\055\300pV2\253\013\016) ( KC\0316\304\034\317\055\300pV2\253\013\016) ]
+/ID [ (\174\301\211\0140\055bU\176\217m\363a\316\334Y) (\174\301\211\0140\055bU\176\217m\363a\316\334Y) ]
 >>
 startxref
-11186
+6166
 %%EOF
