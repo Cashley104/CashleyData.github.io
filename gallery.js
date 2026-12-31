@@ -4,7 +4,7 @@
   const more=document.querySelector('#show-all'),status=document.querySelector('#gallery-status');
   const grid=document.querySelector('#project-gallery');
   let category='all';
-  const groups=[['data','01 / DATA & BI','Turning data into decisions.'],['tools','02 / EXTENSIONS & AUTOMATION','Tools for everyday frustrations.'],['basketball','03 / BASKETBALL ANALYTICS','Exploring the game through data.']];
+  const groups=[['data','01 / DATA & BI','Dashboards and reports'],['tools','02 / EXTENSIONS & AUTOMATION','Chrome extensions'],['basketball','03 / BASKETBALL ANALYTICS','NBA dashboards']];
   const headings=groups.map(([key,label,title])=>{const h=document.createElement('div');h.className='collection-heading';h.innerHTML=`<span>${label}</span><h2>${title}</h2>`;grid.append(h);cards.filter(c=>c.dataset.category===key).forEach(c=>grid.append(c));return {key,h};});
   function render(){
     grid.classList.toggle('is-filtered',category!=='all');
